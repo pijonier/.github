@@ -1,4 +1,4 @@
-# Pigeonnier `.github`
+# Pijonier `.github`
 
 Org-wide GitHub configuration for the [pijonier](https://github.com/pijonier) organization.
 

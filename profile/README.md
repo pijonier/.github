@@ -1,6 +1,6 @@
-# Pigeonnier
+# Pijonier
 
-**Pigeonnier** runs your dev containers and coding agents from anywhere: one server on your host,
+**Pijonier** runs your dev containers and coding agents from anywhere: one server on your host,
 a native app on every device.
 
 - **A server** on the machine that hosts your dev containers: start and stop them, see what is
